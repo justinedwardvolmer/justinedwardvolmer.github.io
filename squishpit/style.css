@@ -18,3 +18,4 @@ a{color:#e8217a}
 nav{margin-top:36px}
 footer{margin-top:40px;color:#a08399;font-size:14px}
 @media(max-width:560px){.feat{grid-template-columns:1fr}}
+.get{display:inline-block;background:linear-gradient(90deg,#ff4f9a,#8a3cff);color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 28px;font-size:18px;box-shadow:0 8px 20px rgba(160,40,200,.3)}
