@@ -14,3 +14,5 @@ header img{width:76px;border-radius:17px}
 header h1{margin:0}header p{margin:2px 0 0;color:#c4b8e6}
 nav{margin-top:36px;padding-top:16px;border-top:1px solid var(--line)}
 footer{margin-top:10px;font-size:14px;color:#a99bd0}
+
+.tag.alt{background:#1f5bd8;margin-left:8px}@media(max-width:560px){.tag.alt{margin-left:0}}
