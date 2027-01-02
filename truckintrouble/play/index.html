@@ -185,7 +185,7 @@ body.tall #stage{height:56.25vw}body.tall #turn{display:block}
 <div id="rev" class="ov hide" role="dialog" aria-label="Keep rolling"><div class="pn"><h2>Keep rolling?</h2><p id="rCo"></p><div class="bar2"><i id="rBar"></i></div><div class="r2"><button class="ab gr" id="rYes"><i class="pl"></i>Watch ad for ten new tires</button><button class="ab sm" id="rNo">No thanks</button></div></div></div>
 <div id="adx" class="hide" role="dialog" aria-label="Test ad"><b>Test ad</b><p>In the iPhone app, a real video plays here.</p><p id="adN"></p><button id="adX">Skip</button></div><div id="note" role="status"></div>
 <div id="cnt" class="hide" aria-live="assertive"></div></div><div id="turn">Turn your phone sideways for the full picture</div>
-<script src="three.min.js"></script>
+<script>(()=>{const no=()=>{const g=document.getElementById('go');if(!g||!g.disabled)return;g.textContent='No 3D graphics here';document.querySelector('.tip').textContent="This browser can't run the demo's 3D graphics. Try an up-to-date Chrome, Safari or Firefox, or another device."};let ok=0;try{ok=!!document.createElement('canvas').getContext('webgl2')}catch(e){}if(!ok)no();addEventListener('error',e=>{if(/WebGL/i.test(e.message||''))no()})})()</script><script src="three.min.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),T=THREE,{sin,cos,abs,min,max,PI,floor,hypot}=Math;
